@@ -23,7 +23,7 @@ p{opacity:.7}
 {
   // Hands a web link to one of his apps: ?scheduler/task/418 -> scheduler://task/418.
   // Only these apps' links, so the page can't be used to open anything else.
-  const apps = {scheduler: "Tempo", finance: "Finance", memory: "Memory", hub: "Hub", locations: "Locations", habits: "Habits"};
+  const apps = {scheduler: "Tempo", finance: "Finance", memory: "Memory", hub: "Hub", locations: "Locations", habits: "Habits", mynotes: "My Notes"};
   const raw = decodeURIComponent(location.search.slice(1) || location.hash.slice(1));
   const m = raw.match(/^([a-z]+)\/([A-Za-z0-9\/._?=&#-]*)$/);
   const t = document.getElementById("t"), go = document.getElementById("go"), msg = document.getElementById("m");
